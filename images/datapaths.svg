@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 464" width="1040" height="464" role="img"><title>Two data paths for the same 16 × 16 matrix-vector product</title><rect width="1040" height="464" fill="#f5f8fc" rx="16"/><g font-family="DejaVu Sans, sans-serif">
+<text x="32" y="48" font-size="25" font-weight="700" fill="#006e68" text-anchor="start">01    Parallel CIM</text>
+<rect x="32" y="74" width="178" height="82" rx="6" fill="#006e68"/>
+<text x="121" y="107" font-size="17" font-weight="700" fill="white" text-anchor="middle">Activation</text>
+<text x="121" y="134" font-size="15" font-weight="400" fill="white" text-anchor="middle">32-bit register</text>
+<text x="220" y="121" font-size="20" font-weight="700" fill="#006e68" text-anchor="middle">→</text>
+<rect x="231" y="74" width="178" height="82" rx="6" fill="#006e68"/>
+<text x="320" y="107" font-size="17" font-weight="700" fill="white" text-anchor="middle">16 columns</text>
+<text x="320" y="134" font-size="15" font-weight="400" fill="white" text-anchor="middle">local weights</text>
+<text x="419" y="121" font-size="20" font-weight="700" fill="#006e68" text-anchor="middle">→</text>
+<rect x="430" y="74" width="178" height="82" rx="6" fill="#006e68"/>
+<text x="519" y="107" font-size="17" font-weight="700" fill="white" text-anchor="middle">Per column</text>
+<text x="519" y="134" font-size="15" font-weight="400" fill="white" text-anchor="middle">16 products</text>
+<text x="618" y="121" font-size="20" font-weight="700" fill="#006e68" text-anchor="middle">→</text>
+<rect x="629" y="74" width="178" height="82" rx="6" fill="#006e68"/>
+<text x="718" y="107" font-size="17" font-weight="700" fill="white" text-anchor="middle">Adder trees</text>
+<text x="718" y="134" font-size="15" font-weight="400" fill="white" text-anchor="middle">4 signed levels</text>
+<text x="817" y="121" font-size="20" font-weight="700" fill="#006e68" text-anchor="middle">→</text>
+<rect x="828" y="74" width="178" height="82" rx="6" fill="#006e68"/>
+<text x="917" y="107" font-size="17" font-weight="700" fill="white" text-anchor="middle">Output</text>
+<text x="917" y="134" font-size="15" font-weight="400" fill="white" text-anchor="middle">16 × 6 bits</text>
+<text x="32" y="194" font-size="17" font-weight="400" fill="#142943" text-anchor="start">Each column stores 16 weights. All 256 products are formed in parallel.</text>
+<text x="32" y="266" font-size="25" font-weight="700" fill="#3455a3" text-anchor="start">02    Conventional shared MAC</text>
+<rect x="32" y="292" width="178" height="82" rx="6" fill="#3455a3"/>
+<text x="121" y="325" font-size="17" font-weight="700" fill="white" text-anchor="middle">Weight bank</text>
+<text x="121" y="352" font-size="15" font-weight="400" fill="white" text-anchor="middle">256 × 2 bits</text>
+<text x="220" y="339" font-size="20" font-weight="700" fill="#3455a3" text-anchor="middle">→</text>
+<rect x="231" y="292" width="178" height="82" rx="6" fill="#3455a3"/>
+<text x="320" y="325" font-size="17" font-weight="700" fill="white" text-anchor="middle">Read port</text>
+<text x="320" y="352" font-size="15" font-weight="400" fill="white" text-anchor="middle">one weight</text>
+<text x="419" y="339" font-size="20" font-weight="700" fill="#3455a3" text-anchor="middle">→</text>
+<rect x="430" y="292" width="178" height="82" rx="6" fill="#3455a3"/>
+<text x="519" y="325" font-size="17" font-weight="700" fill="white" text-anchor="middle">Shared MAC</text>
+<text x="519" y="352" font-size="15" font-weight="400" fill="white" text-anchor="middle">one product</text>
+<text x="618" y="339" font-size="20" font-weight="700" fill="#3455a3" text-anchor="middle">→</text>
+<rect x="629" y="292" width="178" height="82" rx="6" fill="#3455a3"/>
+<text x="718" y="325" font-size="17" font-weight="700" fill="white" text-anchor="middle">Accumulator</text>
+<text x="718" y="352" font-size="15" font-weight="400" fill="white" text-anchor="middle">signed 6-bit</text>
+<text x="817" y="339" font-size="20" font-weight="700" fill="#3455a3" text-anchor="middle">→</text>
+<rect x="828" y="292" width="178" height="82" rx="6" fill="#3455a3"/>
+<text x="917" y="325" font-size="17" font-weight="700" fill="white" text-anchor="middle">Output</text>
+<text x="917" y="352" font-size="15" font-weight="400" fill="white" text-anchor="middle">column write</text>
+<text x="32" y="412" font-size="17" font-weight="400" fill="#142943" text-anchor="start">The FSM aligns each weight with a latched activation element and stores every 16th sum.</text>
+<rect x="32" y="221" width="974" height="2" rx="6" fill="#d3dce9"/>
+</g></svg>

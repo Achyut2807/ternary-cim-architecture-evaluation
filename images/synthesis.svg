@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 368" width="1040" height="368" role="img"><title>Pre-layout cell area and setup slack at 3.5 ns</title><rect width="1040" height="368" fill="#f5f8fc" rx="16"/><g font-family="DejaVu Sans, sans-serif">
+<text x="32" y="44" font-size="23" font-weight="700" fill="#142943" text-anchor="start">Synthesized cell area</text>
+<text x="32" y="88" font-size="17" font-weight="700" fill="#006e68" text-anchor="start">CIM</text>
+<rect x="203" y="68" width="603" height="25" rx="6" fill="#e3e9f2"/>
+<rect x="203" y="68" width="552.19" height="25" rx="6" fill="#006e68"/>
+<text x="825" y="88" font-size="17" font-weight="700" fill="#006e68" text-anchor="start">10,988.93 µm²</text>
+<text x="32" y="133" font-size="17" font-weight="700" fill="#3455a3" text-anchor="start">Conventional</text>
+<rect x="203" y="113" width="603" height="25" rx="6" fill="#e3e9f2"/>
+<rect x="203" y="113" width="433.68" height="25" rx="6" fill="#3455a3"/>
+<text x="825" y="133" font-size="17" font-weight="700" fill="#3455a3" text-anchor="start">8,630.48 µm²</text>
+<text x="32" y="212" font-size="23" font-weight="700" fill="#142943" text-anchor="start">Critical path setup slack</text>
+<text x="32" y="256" font-size="17" font-weight="700" fill="#006e68" text-anchor="start">CIM</text>
+<rect x="203" y="236" width="603" height="25" rx="6" fill="#e3e9f2"/>
+<rect x="203" y="236" width="488.43" height="25" rx="6" fill="#006e68"/>
+<text x="825" y="256" font-size="17" font-weight="700" fill="#006e68" text-anchor="start">+0.81 ns</text>
+<text x="32" y="301" font-size="17" font-weight="700" fill="#3455a3" text-anchor="start">Conventional</text>
+<rect x="203" y="281" width="603" height="25" rx="6" fill="#e3e9f2"/>
+<rect x="203" y="281" width="536.67" height="25" rx="6" fill="#3455a3"/>
+<text x="825" y="301" font-size="17" font-weight="700" fill="#3455a3" text-anchor="start">+0.89 ns</text>
+<text x="32" y="348" font-size="15" font-weight="400" fill="#142943" text-anchor="start">Design Compiler   /   3.5 ns target   /   Zero-based scales for each metric</text>
+</g></svg>

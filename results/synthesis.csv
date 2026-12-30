@@ -1,0 +1,3 @@
+architecture,period_ns,total_cell_area_um2,combinational_um2,sequential_um2,cells,sequential_cells,critical_path_ns,setup_slack_ns,logic_levels
+CIM,3.50,10988.93,6432.13,4556.80,3026,640,2.54,0.81,13
+Conventional,3.50,8630.48,3884.08,4746.39,2457,667,2.45,0.89,14
